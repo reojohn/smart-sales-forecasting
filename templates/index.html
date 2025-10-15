@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Sales Forecasting - Input Data</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="input-container">
+        <div class="input-card">
+            <h1>🧾 Smart Sales Forecasting System</h1>
+            <p>Enter your latest sales data below to generate AI-driven forecasts.</p>
+
+            <!-- ✅ FIXED to match Flask route name -->
+            <form action="{{ url_for('add_sales') }}" method="POST" class="input-form">
+                <div class="form-group">
+                    <label for="month">📅 Month</label>
+                    <input type="text" id="month" name="month" placeholder="e.g. March" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sales">💰 Sales</label>
+                    <input type="number" id="sales" name="sales" placeholder="e.g. 5000" required>
+                </div>
+
+                <button type="submit" class="btn">🚀 Submit Sales Data</button>
+            </form>
+
+            <div class="note">
+                <p>Tip 💡: Make sure to input your monthly sales accurately for better AI forecasts.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
